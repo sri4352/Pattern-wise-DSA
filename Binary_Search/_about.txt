@@ -1,0 +1,14 @@
+📌 About
+Binary Search is an important problem-solving technique in Data Structures and Algorithms (DSA).
+It works by repeatedly dividing a sorted search space into two halves to find a target element efficiently.
+Instead of checking every element one by one, Binary Search eliminates half of the search space in 
+each iteration, reducing the time complexity from O(n) to O(log n).
+
+💡 When to Use?
+When working with sorted arrays.
+When searching for a target element efficiently.
+When finding Lower Bound and Upper Bound.
+
+🔍 Mainly Used in This Repo
+Iterative Binary Search
+Recursive Binary Search

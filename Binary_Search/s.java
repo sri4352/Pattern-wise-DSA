@@ -1,0 +1,21 @@
+package Binary_Search;
+// kth missing positive no(leetcode 1539 and GFG practice)
+public class s {
+    public int findKthPositive(int[] arr, int k) {
+        int low =0;
+        int high =arr.length-1;
+        int ans =0;
+        while (low<=high)
+        {
+            int mid =low+(high-low)/2;
+            int missing =arr[mid]-(mid+1);
+            if (missing<k)
+            {
+                low =mid+1;
+            }
+            else high =mid-1;
+        }
+        return low+k;
+
+    }
+}
